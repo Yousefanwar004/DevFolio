@@ -1,0 +1,434 @@
+.color-nav{
+       background-color:rgba(4,4,4,0.9);
+ 
+
+}
+body{
+     background-color: #F5F5F5;
+}
+.navbar-brand:focus, .navbar-brand:hover{
+        color: unset;
+        color: white;
+
+
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show{
+
+  color: white;
+
+}
+
+.navbar-brand{
+     color: white;
+         font-weight: 600;
+         font-size: 28px;
+}
+
+
+.nav-link{
+      font-size: 16px;
+      font-weight: 600;
+     color: white;
+}
+
+.navbar-nav .nav-link.active{
+           color: white;
+           position: relative;
+        
+
+
+
+}
+.navbar-nav .nav-link.active::after{
+
+             content: '';
+             width:80%;
+             height: 2px;
+             background-color: white;
+             position: absolute;
+             bottom: 0;
+             left: 0;
+
+}
+
+
+.nav-link:focus,.nav-link:hover{
+          color: white;                
+ 
+}
+.nav-item{
+     position: relative;
+}
+
+.hover-editing::after{
+         
+        content: '';
+        position: absolute;
+        color: white;
+        background-color: white;
+        height: 2px;
+        width: 0;
+        bottom: 0;
+        left: 0;
+        transition: all 0.5s;
+}
+
+.hover-editing:hover::after{
+
+       width: 70%;
+
+}
+header{
+     height: 100vh;
+     background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(../images/hero-bg.jpg);
+     background-position: center;
+     background-size: cover;
+     background-repeat: no-repeat;
+     background-attachment: fixed;
+     position: relative;
+     z-index: 999;
+
+
+}
+.header-content{
+           h1{
+          font-weight: 600;
+          font-size: 72px;
+
+           }
+           p{
+               font-weight: 600;
+               font-size: 40px;
+           }
+    
+
+}
+
+.header-animation::after{
+         content: "|";
+        
+     animation: typing  infinite 4.5s alternate;
+}
+
+@keyframes typing {
+    0%{ content: ' |'; } 
+   1%{ content: "D|";}
+   2%{content: "De|";}
+   3%{content: "Des|";}
+   4%{content: "Desi|";}
+   5%{content: "Desig|";}
+   6%{content: "Design|";}
+   7%{content: "Designe|";}
+   20%{content: "Designer|";}
+   25%{content: "Designe|";}
+  26%{content: "Design|";}
+  27%{content: "Desig|";}
+  28%{content: "Desige|";}
+  29%{content: "Desig|";}
+ 30%{content: "Desi|";}
+ 31%{content: "Des|";}
+32%{content: "De|";}
+ 33%{content: "Dev|";}
+ 34%{content: "Deve|";}
+  35%{content: "Deve|";}
+   36%{content: "Devel|";}
+   37%{content: "Develo|";}
+   38%{content: "Develop|";}
+     39%{content: "Develope|";}
+     49%{content: "Developer|";}
+     56%{content: "Develope|";}
+      57%{content: "Develop|";}
+      58%{content: "Develo|";}
+      59%{content: "Devel|";}
+      60%{content: "Deve|";}
+      61%{content: "Dev|";}
+      62%{content: "De|";}
+      63%{content: "D|";}
+      64%{content: "|";}
+      65%{content: "F|";}
+      66%{content: "Fr|";}
+      67%{content: "Fre|";}
+      68%{content: "Free|";}
+      67%{content: "Freel|";}
+      67%{content: "Freela|";}
+      68%{content: "Freelan|";}
+      69%{content: "Freelanc|";}
+      70%{content: "Freelance|";}
+      71%{content: "Freelancer|";}
+          76%{content: "Freelance|";}
+            77%{content: "Freelanc|";}
+            78%{content: "Freelan|";}
+            79%{content: "Freela|";}
+            80%{content: "Freel|";}
+            81%{content: "Free|";}
+            82%{content: "Fre|";}
+            83%{content: "Fr|";}
+            84%{content: "F|";}
+            85%{content: "|";}
+            86%{content: "P|";}
+          87%{content: "Ph|";}
+            88%{content: "Pho|";}
+            89%{content: "Phot|";}
+            90%{content: "Photo|";}
+            91%{content: "Photog|";}
+            92%{content: "Photogr|";}
+            93%{content: "Photogra|";}
+            94%{content: "Photograp|";}
+            95%{content: "Photograph|";}
+            96%{content: "Photographe|";}
+            100%{content: "Photographer|";}
+           
+            
+
+
+
+}
+
+
+
+.box-shadow{
+     background-color: #FFFFFF;
+     box-shadow:gray;
+
+
+}
+
+
+.under-line{
+       position: relative;
+       padding-bottom: 10px;
+       font-size: 32px;
+
+}
+
+
+
+.under-line::after{
+      content: "";
+      position: absolute;
+       background: #0078FF;
+       height: 3px;
+       top: 42px;
+       left: 0;
+       width: 16%;
+
+}
+.undrline-color{
+      position: relative;
+           color: #4e4e4e;
+           font-size: 16px;
+
+}
+.undrline-color::after{
+         content: "";
+         position: absolute;
+         background: #0078FF;
+         height: 5px;
+         width: 12%;
+         left: 173px;
+         bottom:-15px ;
+} 
+
+
+.icon-edit{
+      border-radius: 50%;
+      border: 10px solid #0078FF;
+      transition: all 1s;
+}
+
+
+
+.box:hover .icon-edit{
+         background-color: #0078FF;
+         color: white;
+          border: 10px solid #CDE1F8;
+
+         
+
+
+
+}
+
+.bg-img{
+     background-image:linear-gradient(rgb(17, 120, 255,0.8),rgb(17, 120, 255,0.8)) ,url(../images/counters-bg.jpg);
+     background-position: center;
+     background-size: cover;
+     background-attachment: fixed;
+       
+
+}
+.icon-card{
+       
+           border-radius: 50%;
+      border: 5px solid hsl(212, 100%, 50%);
+     
+
+}
+.text-color{
+
+      color: #0078FF;
+
+}
+.card picture img{
+         transition: all 1s;
+}
+
+.card:hover picture img{
+        
+        transform: scale(1.3);
+    
+
+
+}
+
+.bg-carousel{
+     background-image:linear-gradient(rgb(17, 120, 255,0.7),rgb(17, 120, 255,0.7)) ,url(../images/overlay-bg.jpg);
+     background-position: center;
+     background-size: cover;
+     background-attachment: fixed;
+
+
+}
+
+.carousel-indicators [data-bs-target] {
+      width: 12px;
+     height: 12px;
+      border-radius: 50%;
+
+}
+.card-body{
+       position: relative;
+
+}
+
+
+
+.badge-postion{
+            position: absolute;
+             top: -11px;
+             right: 41%;
+             padding-inline: 20px;
+             padding-block: 8px;
+             
+}
+.badge-postion2{
+            position: absolute;
+             top: -11px;
+             right: 38%;
+             padding-inline: 20px;
+             padding-block: 8px;
+             
+}
+
+
+.footer-link{
+
+      text-decoration: none;
+      color: black;
+    transition: all 1s;
+}
+
+.footer-link:hover{
+
+     color: #0078FF;
+}
+
+
+.card-title{
+
+
+     transition: all 1s;
+
+}
+
+
+.card-title:hover{
+       color: #0078FF;
+       cursor: pointer;
+      
+}
+
+.img-w {
+
+     width: 50px;
+}
+
+.bg-contact{
+          background-image:linear-gradient(rgb(17, 120, 255,0.7),rgb(17, 120, 255,0.7)) ,url(../images/overlay-bg.jpg);
+     background-position: center;
+     background-size: cover;
+     background-attachment: fixed;
+
+}
+
+.btn-form{
+     background: #0078ff;
+     border: 0;
+    border-radius: 100vh;
+    padding: 10px 24px;
+    color: #fff;
+    border: 5px solid;
+     overflow: hidden;
+    transition: all 1s;
+
+}
+
+.btn-form:hover{
+                   background-color: #3393ff;
+                 border: 5px solid #CDE1F8;
+
+}
+
+.contact-color{
+
+      color: #3393ff;
+
+}
+
+
+
+.icon-editt{
+      border-radius: 50%;
+      border: 5px solid #0078FF;
+      transition: all 1s;
+      padding: 10px;
+}
+
+
+
+ .icon-editt:hover{
+         background-color: #0078FF;
+         color: white;
+          border: 5px solid #CDE1F8;
+
+         
+
+
+
+}
+
+footer{
+      background: #0062D3;
+
+}
+
+.back-to-top {
+    position: fixed;
+    right:20px;
+    bottom: 20px;
+    z-index: 998;
+    width: 40px;
+    height: 40px;
+    background: rgb(0, 120, 255);
+    border-radius: 50px;
+    transition: all 0.4s;
+    color: white;
+
+           
+
+}
+.back-to-top:hover{
+
+      background-color: #298eff;
+
+}
